@@ -1,0 +1,44 @@
+[
+  {
+    "_id": "6935ada9844ad58db3850091",
+    "id": 1,
+    "title": "delectus aut autem",
+    "completed": false,
+    "__v": 0
+  },
+  {
+    "_id": "6935b3050cf0dad7aa4ffbf7",
+    "id": 1,
+    "title": "delectus aut autem",
+    "completed": false,
+    "__v": 0
+  },
+  {
+    "_id": "6935b3400cf0dad7aa4ffbf9",
+    "id": 2,
+    "title": "quis ut nam facilis et officia qui",
+    "completed": false,
+    "__v": 0
+  },
+  {
+    "_id": "6935b3590cf0dad7aa4ffbfb",
+    "id": 3,
+    "title": "fugiat veniam minus",
+    "completed": false,
+    "__v": 0
+  },
+  {
+    "_id": "6935bb2c696f2d20e7e4111c",
+    "id": 1,
+    "name": "usman",
+    "created": "2025-12-07T17:36:44.439Z",
+    "__v": 0
+  },
+  {
+    "_id": "6935be35b3d5f01eb9a3598c",
+    "id": 1,
+    "name": "usman",
+    "created": "2025-12-07T17:49:41.346Z",
+    "__v": 0
+  }
+]

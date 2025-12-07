@@ -1,0 +1,17 @@
+{
+  "name": "scd-25-nodeapp",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node app.js",
+    "cli": "node cli.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "mongoose": "^9.0.1",
+    "node-fetch": "^3.3.2",
+    "prompt-sync": "^4.2.0"
+  }
+}
+
